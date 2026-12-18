@@ -1,6 +1,6 @@
 # CodeAudit
 
-[![CI](https://github.com/jayemabu-spec/codeaudit-sast-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/jayemabu-spec/codeaudit-sast-lite/actions/workflows/ci.yml)
+[![CI](https://github.com/fairooz-rubayet/codeaudit-sast-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/fairooz-rubayet/codeaudit-sast-lite/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ reports with severity-gated exit codes for CI.
 ## Quick start
 
 ```bash
-git clone https://github.com/jayemabu-spec/codeaudit-sast-lite.git
+git clone https://github.com/fairooz-rubayet/codeaudit-sast-lite.git
 cd codeaudit-sast-lite
 pip install -e ".[test]"
 
