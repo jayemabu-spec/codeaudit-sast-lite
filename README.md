@@ -4,7 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**SAST-lite for everyday code** — a dependency-free, line-based scanner that
+**SAST-lite for everyday code**, a dependency-free, line-based scanner that
 flags hardcoded secrets (with snippets redacted), dangerous calls
 (`eval`/`exec`/`pickle`), SQL string formatting, disabled TLS verification,
 weak hashes, unsafe YAML loading, wildcard CORS, and more. Text or JSON

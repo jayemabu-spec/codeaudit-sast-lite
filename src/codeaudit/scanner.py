@@ -2,7 +2,7 @@
 
 This is deliberately a *triage* tool: regex rules with explicit,
 reviewable patterns and redacted snippets.  It is not a replacement
-for a full AST/dataflow analyser (Semgrep, CodeQL) — see Limitations.
+for a full AST/dataflow analyser (Semgrep, CodeQL), see Limitations.
 """
 from __future__ import annotations
 
